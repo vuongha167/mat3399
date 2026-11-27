@@ -1,0 +1,6 @@
+Model,EM,F1,Experiment,Num_train_windows,Training_time_sec
+Baseline (Keyword Overlap),0.95,19.61,Exp3_Baseline_vs_BERT,,
+Fine-tuned bert-base-uncased,80.18,87.69,Exp3_Baseline_vs_BERT,,
+128,79.06,86.33,Exp1_Context_Length,179509.0,1169.6
+256,78.42,86.41,Exp1_Context_Length,96281.0,1151.0
+384,78.46,86.49,Exp1_Context_Length,88506.0,1552.2
